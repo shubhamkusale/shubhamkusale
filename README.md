@@ -1,167 +1,61 @@
-<!-- ============================================================ -->
-<!-- README placeholders to VERIFY/REPLACE before committing:      -->
-<!--   {{GITHUB_USERNAME}}  -> your exact GitHub username          -->
-<!--   {{LEETCODE_USER}}    -> your LeetCode username              -->
-<!--   {{LINKEDIN_URL}}     -> your LinkedIn profile URL           -->
-<!--   {{INSTA_USER}}       -> your Instagram handle               -->
-<!--   Project links below  -> confirm each repo name is exact     -->
-<!-- ============================================================ -->
+<!-- Before you commit: open every link, and delete any badge for a tool you cannot explain in an interview. -->
 
 <h1 align="center">Hi, I'm Shubham 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=900&height=70&lines=AI+%2F+ML+Engineer+in+the+making;Building+a+local+Jarvis-style+AI+assistant;Python+%E2%80%A2+Machine+Learning+%E2%80%A2+Automation;Turning+Iron+Man+ideas+into+real+code" alt="Typing SVG" />
+  <b>AI / GenAI engineer in training</b><br>
+  Python · FastAPI · RAG · Qdrant · LLM agents
 </p>
 
 <p align="center">
-  <a href="{{LINKEDIN_URL}}"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/{{LEETCODE_USER}}/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="https://instagram.com/{{INSTA_USER}}"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username={{GITHUB_USERNAME}}&style=for-the-badge&color=22D3EE&label=Profile+Views"/>
+  <a href="https://linkedin.com/in/shubham-kusale"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/shubhamkusale"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 ---
 
-### 🚀 About Me
+### About
 
-```python
-class Shubham:
-    def __init__(self):
-        self.role        = "AI/ML Engineer (in training)"
-        self.education   = "BCA, Sandip University, Nashik"
-        self.focus       = ["Machine Learning", "AI Agents", "Automation"]
-        self.building    = "Jarvis — a local, voice-driven AI assistant"
-        self.learning    = ["Deep Learning", "LLMs & RAG", "MLOps"]
-        self.long_term   = "AI agency + robotics & exoskeleton engineering"
-        self.philosophy  = "Understand the WHY before the HOW"
+Final-year BCA student at Sandip University, Nashik. I build AI systems end to end: retrieval, tool calling, a backend API, and tests. I'm looking for an **AI/ML internship or entry-level role**.
 
-    def current_mission(self):
-        return "Become an AI/ML engineer and ship things that matter."
-```
+### What I'm working on now
 
-> 💡 I blend **code + creativity** to build real, useful tools — from automation bots
-> that save me time to a from-scratch AI assistant inspired by Iron Man's Jarvis.
+- **Memory Service**: a FastAPI + SQLite notes API with automated tests. Next: semantic search with Qdrant and an `/ask` endpoint that answers with sources.
+- **Jarvis V2**: improving my voice AI agent.
+- **Learning**: Docker, RAG evaluation, and data structures and algorithms.
 
----
+### Featured projects
 
-### 🧠 Tech Stack
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Jarvis](https://github.com/shubhamkusale/Jarvis)** | Voice AI agent with tool calling, RAG memory, a sandboxed calculator (no `eval`), retry logic and a FastAPI endpoint. Solo project. | Whisper · Groq · Python · FastAPI |
+| **[Talk2Code](https://github.com/shubhamkusale/Talk2Code)** | Open-source assistant that answers questions about any GitHub repo, citing the file and line. Team of 4: I built the core architecture and the agent layer connecting Qdrant search with Groq. | Python · Qdrant · Groq · RAG |
+| **[Ai-Journey](https://github.com/shubhamkusale/Ai-Journey)** | An open learning log: 16 weeks of ML built from scratch, plus the Memory Service. Highlights: CNN digit recognizer (99.10% test accuracy), spam classifier (99.2% on 5,572 messages), a neural network in pure NumPy. | PyTorch · scikit-learn · NumPy |
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+More projects: TermiVibe (a terminal music visualizer), Clean Sweep (a downloads-folder organiser), Digital Diary (an encrypted journal), and an AI news digest bot.
 
-**AI / ML & Data**
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
-</p>
+### Tech stack
 
-**Backend & Tools**
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<!-- NOTE: I included SQL, PyTorch, FastAPI, Flutter, Firebase, Ollama because they match your real
-     roadmap & projects. REMOVE any badge for a tool you haven't actually touched yet — an honest
-     README is stronger than an inflated one, and you'll get asked about every badge in interviews. -->
+### GitHub stats
 
----
-
-### 🔭 What I'm Building
-
-🤖 **Jarvis** — a local, privacy-first AI assistant (voice + memory + agent tools), running on my own
-GPU. Evolving from a simple bot toward a tool-using agent with a holographic interface. *My flagship.*
-
-📚 **AI-Journey** — my open learning log: weekly hands-on ML projects as I work through a structured
-roadmap from classical ML to deep learning, LLMs, and agents.
-
-⚙️ **Automation tools** — small Python bots that solve real, boring problems (file organizers, a daily
-AI news digest delivered to Telegram, and more on the way).
-
----
-
-### 💡 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🎵 [TermiVibe]({{TERMIVIBE_URL}})
-**Real-time music visualizer**
-Visualizes music frequencies live in the terminal.
-`Python` · `Audio Processing`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🧹 [Clean Sweep]({{CLEANSWEEP_URL}})
-**Desktop auto-organizer**
-Automatically sorts and cleans my Downloads folder.
-`Python` · `Automation`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📓 Digital Diary
-**Encrypted personal journal**
-A private, secure notes app with encryption.
-`Python` · `Cryptography`
-
-</td>
-<td width="50%" valign="top">
-
-#### 📰 AI News Digest Bot
-**Daily AI-summarized news → Telegram**
-Fetches top tech news, summarizes it with an LLM, delivers it to me each day.
-`Python` · `LLM API` · `Telegram Bot`
-
-</td>
-</tr>
-</table>
-
-<!-- Add Jarvis as a featured project here once its repo is public:
-#### 🤖 [Jarvis]({{JARVIS_URL}})
-**Local AI assistant** — voice, memory, and agent tools running on-device.
-`Python` · `PyTorch` · `Ollama` · `RAG`
--->
-
----
-
-### 📊 GitHub Stats
-
+<!-- If these images show an error or stay blank, delete this whole section. These free widgets sometimes go down. -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username={{GITHUB_USERNAME}}&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username={{GITHUB_USERNAME}}&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user={{GITHUB_USERNAME}}&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username={{GITHUB_USERNAME}}&theme=tokyonight&no-frame=true&column=7&margin-w=8" alt="Trophies" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhamkusale&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamkusale&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 ---
 
-<p align="center">
-  <i>⚡ Currently leveling up in Deep Learning & AI Agents — building in public, one commit at a time.</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=22D3EE&height=100&section=footer" width="100%"/>
-</p>
+<p align="center"><i>Building in public, one commit at a time.</i></p>
